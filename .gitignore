@@ -1,0 +1,31 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.class
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Config files
+config.json
+PurchasePig_Deployment/config.json
+app_debug.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+token.json
+PurchasePig_Deployment/token.json
+*.exe
+*.pkg
+token.json
+credentials.json
+build2/
+
